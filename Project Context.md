@@ -117,6 +117,8 @@ Built 22/10/2026 as 1.1.0: #13 (search kept on switch), #14 (beer link), #15 (GI
 
 - 1.2.2 (11/11/2026): Thunderbird 160 switched Thundergif Live 1.2.1 off (cap 159.*). check.py on 160: ATN edition passes unchanged; Live passes with the cap raised. `npm run compat -- 160` raised Live's cap to 160.*, version 1.2.2; check re-run all good, 117 tests pass. compat.mjs now also bumps package-lock.json (it was left behind). GitHub Release v1.2.1 was published 06/11/2026 by the maintainer. The ATN edition needs no upload for 160; when 1.2.0's review finishes, upload the newest ATN file (1.2.2) rather than 1.2.1. GitHub Release v1.2.2 published 11/11/2026 by the maintainer: https://github.com/w1bbsy/thundergif/releases/tag/v1.2.2 (marked Latest, both files match the local builds). ATN: 1.2.0 and 1.2.1 were approved (1.2.1 uploaded by the maintainer); 1.2.2 uploaded by the agent 12/11/2026 at the maintainer's request (first upload hit an ATN 502, retried; validation 0 errors, 5 warnings as before; source-code question answered No; release and reviewer notes approved by the maintainer) and showed as Approved straight away. The ATN edition is now listed and current.
 
+- 1.2.3 (01/12/2026): Thunderbird 161 switched Thundergif Live 1.2.2 off (cap 160.*). check.py on 161: ATN edition passes unchanged; Live passes with the cap raised. `npm run compat -- 161` raised Live's cap to 161.*, version 1.2.3 (lock file now bumped by the script); check re-run all good, 117 tests pass, typecheck clean.
+
 ## Thunderbird 159 (29/10/2026)
 
 - Maintainer updated to Thunderbird 159.0; Thundergif (capped at 158) is switched off with "incompatible with Thunderbird 159.0".
